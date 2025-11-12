@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Blog Auto</title>
+    <style>
+        :root{
+            --bg:#0f1724;
+            --card:#0b1220;
+            --accent:#ff3b3b;
+            --muted:#9aa4b2;
+            --text:#e6eef6;
+        }
+        *{box-sizing:border-box}
+        body{
+            margin:0;
+            font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background:linear-gradient(180deg,#071026 0%,var(--bg) 100%);
+            color:var(--text);
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            line-height:1.45;
+        }
+        header{
+            padding:28px 20px;
+            text-align:center;
+            border-bottom:1px solid rgba(255,255,255,0.03);
+        }
+        header h1{
+            margin:0;
+            font-size:1.6rem;
+            letter-spacing:0.4px;
+        }
+        header p{
+            margin:6px 0 0;
+            color:var(--muted);
+            font-size:0.95rem;
+        }
+        main{padding:28px 18px; max-width:1100px; margin:0 auto;}
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:18px;
+            margin-top:18px;
+        }
+        .card{
+            background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+            border:1px solid rgba(255,255,255,0.03);
+            padding:14px;
+            border-radius:12px;
+            transition:transform .18s ease, box-shadow .18s ease;
+            overflow:hidden;
+        }
+        .card:focus-within, .card:hover{
+            transform:translateY(-6px);
+            box-shadow:0 10px 30px rgba(2,6,23,0.6);
+        }
+        .thumb{
+            display:block;
+            width:100%;
+            height:160px;
+            background:linear-gradient(135deg,#0b1320 0%, #122134 100%);
+            border-radius:8px;
+            overflow:hidden;
+            margin-bottom:12px;
+            position:relative;
+        }
+        .thumb img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+            background:transparent;
+        }
+        .thumb a{display:block; width:100%; height:100%;}
+        .meta{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:10px;
+            margin-bottom:8px;
+        }
+        .title{
+            font-weight:600;
+            font-size:1.05rem;
+            margin:0;
+        }
+        .type{
+            font-size:0.82rem;
+            color:var(--muted);
+            background:rgba(255,255,255,0.02);
+            padding:6px 8px;
+            border-radius:999px;
+        }
+        p.lead{
+            color:var(--muted);
+            font-size:0.95rem;
+            margin:8px 0 12px;
+        }
+        ul.specs{
+            list-style:none;
+            padding:0;
+            margin:0;
+            display:grid;
+            grid-template-columns:repeat(2,1fr);
+            gap:8px 12px;
+            font-size:0.92rem;
+        }
+        ul.specs li{
+            color:var(--muted);
+            background:rgba(255,255,255,0.01);
+            padding:8px;
+            border-radius:6px;
+        }
+        footer{color:var(--muted); text-align:center; margin:26px 0 12px; font-size:0.88rem;}
+        @media (max-width:520px){
+            .thumb{height:140px}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blog Auto • Storie e dati tecnici</h1>
+        <p>Clicca l'immagine per aprire la pagina dedicata</p>
+    </header>
+
+    <main>
+
+
+<hr />
+<section class="grid" aria-label="Elenco articoli auto">
+    <!-- Card 1: Lamborghini Countach -->
+    <article class="card">
+        <div class="thumb">
+            <a href="lamborghini_countach.html" title="Apri articolo Lamborghini Countach">
+                <img src="Lamborghini-Countach.jpg" alt="Immagine Lamborghini Countach LP5000 QV (1985)" width="800" height="450" />
+            </a>
+        </div>
+        <div class="meta">
+            <h2 class="title">Lamborghini Countach LP5000 QV</h2>
+            <span class="type">Sportiva</span>
+        </div>
+        <p class="lead">
+            Icona assoluta degli anni ’80, simbolo del design estremo e delle supercar italiane.
+        </p>
+        <ul class="specs" aria-label="Specifiche Lamborghini Countach">
+            <li>Motore: V12 aspirato</li>
+            <li>Cilindrata: 5.167 cm³</li>
+            <li>Potenza: 455 CV @ 7.000 giri/min</li>
+            <li>Consumi: circa 5–6 km/l</li>
+            <li>Trasmissione: manuale a 5 marce, trazione posteriore</li>
+            <li>Porte: 2 (ad apertura verticale “Lambo doors”)</li>
+        </ul>
+    </article>
+
+    <!-- Card 2: Lancia Delta HF Integrale Evoluzione -->
+    <article class="card">
+        <div class="thumb">
+            <a href="lancia_delta.html" title="Apri articolo Lancia Delta HF Integrale Evoluzione">
+                <img src="lancia_delta.jpg" alt="Immagine Lancia Delta HF Integrale Evoluzione (1991)" width="800" height="450" />
+            </a>
+        </div>
+        <div class="meta">
+            <h2 class="title">Lancia Delta HF Integrale Evoluzione</h2>
+            <span class="type">Rally</span>
+        </div>
+        <p class="lead">
+            Regina dei rally, famosa per le sue vittorie nel WRC e per la trazione integrale leggendaria.
+        </p>
+        <ul class="specs" aria-label="Specifiche Lancia Delta HF Integrale Evoluzione">
+            <li>Motore: 4 cilindri in linea turbo</li>
+            <li>Cilindrata: 1.995 cm³</li>
+            <li>Potenza: 210 CV @ 5.750 giri/min</li>
+            <li>Consumi: circa 8–9 km/l</li>
+            <li>Trasmissione: manuale a 5 marce, trazione integrale permanente</li>
+            <li>Porte: 5</li>
+        </ul>
+    </article>
+
+    <!-- Card 3: BMW M3 E30 -->
+    <article class="card">
+        <div class="thumb">
+            <a href="bmw_m3_e30.html" title="Apri articolo BMW M3 E30">
+                <img src="bmw_m3_e30.jpg" alt="Immagine BMW M3 E30 (1986–1991)" width="800" height="450" />
+            </a>
+        </div>
+        <div class="meta">
+            <h2 class="title">BMW M3 E30</h2>
+            <span class="type">Sportiva</span>
+        </div>
+        <p class="lead">
+            La prima M3, nata per l’omologazione nel DTM, equilibrio perfetto tra sportività e precisione tedesca.
+        </p>
+        <ul class="specs" aria-label="Specifiche BMW M3 E30">
+            <li>Motore: 4 cilindri in linea aspirato (S14)</li>
+            <li>Cilindrata: 2.302 cm³</li>
+            <li>Potenza: 200 CV @ 6.750 giri/min</li>
+            <li>Consumi: circa 9–10 km/l</li>
+            <li>Trasmissione: manuale a 5 marce, trazione posteriore</li>
+            <li>Porte: 2</li>
+        </ul>
+    </article>
+
+    <!-- Card 4: Lada Riva -->
+    <article class="card">
+        <div class="thumb">
+            <a href="lada_riva.html" title="Apri articolo Lada Riva">
+                <img src="lada_riva.jpg" alt="Immagine Lada Riva (2107, anni ’80)" width="800" height="450" />
+            </a>
+        </div>
+        <div class="meta">
+            <h2 class="title">Lada Riva</h2>
+            <span class="type">Berlina</span>
+        </div>
+        <p class="lead">
+            Berlina sovietica semplice e robusta, derivata dalla Fiat 124, sinonimo di affidabilità spartana.
+        </p>
+        <ul class="specs" aria-label="Specifiche Lada Riva">
+            <li>Motore: 4 cilindri in linea aspirato</li>
+            <li>Cilindrata: 1.500 cm³</li>
+            <li>Potenza: 75 CV @ 5.800 giri/min</li>
+            <li>Consumi: circa 10–11 km/l</li>
+            <li>Trasmissione: manuale a 5 marce, trazione posteriore</li>
+            <li>Porte: 4</li>
+        </ul>
+    </article>
+</section>
+<hr />
+
+<footer>
+    blog auto — ITS Rizzoli
+</footer>
+</main>
+</body>
+</html>
+

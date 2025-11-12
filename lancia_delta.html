@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informazioni sulla Macchina</title>
+    <style>
+        :root{
+            --bg:#0f1724;
+            --card:#0b1220;
+            --accent:#ff3b3b;
+            --muted:#9aa4b2;
+            --text:#e6eef6;
+        }
+        *{box-sizing:border-box}
+        body{
+            margin:0;
+            font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background:linear-gradient(180deg,#071026 0%,var(--bg) 100%);
+            color:var(--text);
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            line-height:1.45;
+        }
+        header{
+            padding:28px 20px;
+            text-align:center;
+            border-bottom:1px solid rgba(255,255,255,0.03);
+        }
+        header h1{
+            margin:0;
+            font-size:1.6rem;
+            letter-spacing:0.4px;
+        }
+        header p{
+            margin:6px 0 0;
+            color:var(--muted);
+            font-size:0.95rem;
+        }
+        .home-button {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: var(--accent);
+            color: var(--text);
+            border: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .home-button:hover {
+            background-color: #ff2a2a;
+        }
+        main{padding:28px 18px; max-width:600px; margin:0 auto;}
+        .card{
+            background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+            border:1px solid rgba(255,255,255,0.03);
+            padding:14px;
+            border-radius:12px;
+            transition:transform .18s ease, box-shadow .18s ease;
+            overflow:hidden;
+        }
+        .thumb{
+            display:block;
+            width:100%;
+            height:300px;
+            background:linear-gradient(135deg,#0b1320 0%, #122134 100%);
+            border-radius:8px;
+            overflow:hidden;
+            margin-bottom:12px;
+        }
+        .description, .specifications {
+            margin-top: 16px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            margin: 0;
+        }
+        p {
+            color: var(--muted);
+            font-size:0.95rem;
+            margin: 8px 0;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.92rem;
+        }
+        li {
+            color: var(--muted);
+            background:rgba(255,255,255,0.01);
+            padding:8px;
+            border-radius:6px;
+            margin-top: 8px;
+        }
+        footer{color:var(--muted); text-align:center; margin:26px 0 12px; font-size:0.88rem;}
+    </style>
+</head>
+<body>
+
+<header>
+    <button class="home-button" onclick="window.location.href='index.html'">Home</button>
+    <h1>Informazioni sulla Macchina</h1>
+    <p>Dettagli della macchina selezionata</p>
+</header>
+
+<main>
+    <div class="card">
+        <div class="thumb">
+            <!-- Immagine principale della macchina -->
+            <a href="lancia_delta.jpg" target="_blank" rel="noopener">
+                <img src="lancia_delta.jpg" alt="Lamborghini Countach" style="width:100%; height:100%; object-fit:cover; display:block;">
+            </a>
+        </div>
+        <div class="description">
+            <h2>Descrizione</h2>
+            <p>Simbolo indiscusso del rally e dell’ingegneria italiana, la Lancia Delta HF Integrale Evoluzione rappresenta l’apice della leggendaria dinastia Delta. Prodotta nei primi anni ’90 per celebrare i successi nei campionati del mondo rally, unisce prestazioni estreme e design muscoloso. Il suo motore 2.0 turbo da 210 CV, la trazione integrale permanente e l’assetto sportivo la rendono un’auto dal carattere unico, capace di offrire emozioni pure su ogni tipo di percorso. Ancora oggi è un’icona per appassionati e collezionisti di tutto il mondo.</p>
+        </div>
+        <div class="specifications">
+            <h2>Specifiche</h2>
+            <ul>
+                <li>Motore: 4 cilindri in linea 2.0 turbo, 16 valvole</li>
+                <li>Potenza massima: 210 CV (154 kW) a 5.750 giri/min</li>
+                <li>Coppia massima: 300 Nm a 3.000 giri/min</li>
+                <li>Trasmissione: Manuale a 5 marce, trazione integrale permanente</li>
+                <li>Velocità massima: circa 210 km/h</li>
+                <li>Accelerazione 0–100 km/h: 6,5 secondi</li>
+            </ul>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Informazioni sulla Macchina</p>
+</footer>
+
+</body>
+</html>
